@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRent AI - House Rent Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+        </div>
+        <p class="loading-text">SmartRent AI</p>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>SmartRent AI</span>
+                </a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#predict" class="nav-link">Predict</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#predict" class="btn-primary nav-cta">Get Started</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Predict Your Perfect</span>
+                        <br>
+                        <span class="typing-text">House Rent with AI</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Leverage cutting-edge artificial intelligence to forecast property rental yields with 98.4% accuracy across major metropolitan areas. Make smarter real estate decisions today.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#predict" class="btn-primary btn-glow">
+                            <i class="fas fa-chart-line"></i>
+                            Predict Your Price
+                        </a>
+                        <a href="#features" class="btn-secondary">
+                            <i class="fas fa-rocket"></i>
+                            Explore Features
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="984">0</h3>
+                            <span>% Accuracy</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="50000">0</h3>
+                            <span>+ Predictions</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="150">0</h3>
+                            <span>+ Cities</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card glass-card">
+                        <div class="card-header">
+                            <span class="badge">AI Confidence 98.4%</span>
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="card-body">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500" alt="Modern House">
+                            </div>
+                            <div class="property-details">
+                                <h4>Modern Luxury Apartment</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Downtown, New York</p>
+                                <div class="price-tag">$4,850<span>/month</span></div>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <div class="mini-chart">
+                                <div class="chart-bar" style="height: 60%"></div>
+                                <div class="chart-bar" style="height: 80%"></div>
+                                <div class="chart-bar" style="height: 70%"></div>
+                                <div class="chart-bar" style="height: 90%"></div>
+                                <div class="chart-bar" style="height: 85%"></div>
+                            </div>
+                            <span>Trend: +12.5%</span>
+                        </div>
+                    </div>
+                    <div class="floating-card float-1">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Market Analysis</span>
+                    </div>
+                    <div class="floating-card float-2">
+                        <i class="fas fa-home"></i>
+                        <span>Property Match</span>
+                    </div>
+                    <div class="floating-card float-3">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>Best Price</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="gradient-text">Powerful Features</span>
+                </h2>
+                <p class="section-subtitle">Intelligence at Every Step</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Based Prediction</h3>
+                    <p>Advanced neural networks analyze thousands of data points to provide accurate rent predictions.</p>
+                    <div class="feature-glow"></div>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Smart Location Analysis</h3>
+                    <p>Deep insights into neighborhood trends, amenities, and future development plans.</p>
+                    <div class="feature-glow"></div>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Real-Time Estimation</h3>
+                    <p>Get instant rental estimates powered by live market data and AI algorithms.</p>
+                    <div class="feature-glow"></div>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>Budget Recommendations</h3>
+                    <p>Personalized budget suggestions based on your income and preferences.</p>
+                    <div class="feature-glow"></div>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Property Insights</h3>
+                    <p>Comprehensive property analysis including valuation trends and investment potential.</p>
+                    <div class="feature-glow"></div>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>User-Friendly Interface</h3>
+                    <p>Intuitive design that makes complex data easy to understand and act upon.</p>
+                    <div class="feature-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-card glass-card">
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <h3 class="counter" data-target="98">0</h3>
+                                <span>% Accuracy</span>
+                            </div>
+                            <div class="about-stat">
+                                <h3 class="counter" data-target="10">0</h3>
+                                <span>M+ Data Points</span>
+                            </div>
+                            <div class="about-stat">
+                                <h3 class="counter" data-target="24">0</h3>
+                                <span>/7 Support</span>
+                            </div>
+                        </div>
+                        <div class="workflow-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-text">Data Ingestion</div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-text">Neural Processing</div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-text">Instant Valuation</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">
+                        <span class="gradient-text">Precision Data for</span>
+                        <br>Smart Decisions
+                    </h2>
+                    <p class="about-description">
+                        SmartRent AI revolutionizes how you approach rental decisions. Our sophisticated AI engine processes millions of data points including location trends, property features, market dynamics, and economic indicators to deliver predictions you can trust.
+                    </p>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>For Tenants: Find your perfect home within budget</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>For Owners: Maximize your rental income potential</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>For Investors: Make data-driven investment decisions</span>
+                        </div>
+                    </div>
+                    <a href="#predict" class="btn-primary btn-glow">
+                        <i class="fas fa-arrow-right"></i>
+                        Start Predicting
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prediction Form Section -->
+    <section class="prediction" id="predict">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="gradient-text">Predict Your Rent</span>
+                </h2>
+                <p class="section-subtitle">Enter property details for AI-powered estimation</p>
+            </div>
+            <div class="prediction-container">
+                <form class="prediction-form glass-card" id="predictionForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">
+                                <i class="fas fa-city"></i>
+                                City / Location
+                            </label>
+                            <select id="city" required>
+                                <option value="">Select City</option>
+                                <option value="mumbai">Mumbai</option>
+                                <option value="delhi">Delhi</option>
+                                <option value="bangalore">Bangalore</option>
+                                <option value="chennai">Chennai</option>
+                                <option value="hyderabad">Hyderabad</option>
+                                <option value="pune">Pune</option>
+                                <option value="kolkata">Kolkata</option>
+                                <option value="ahmedabad">Ahmedabad</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bhk">
+                                <i class="fas fa-bed"></i>
+                                BHK Type
+                            </label>
+                            <select id="bhk" required>
+                                <option value="">Select BHK</option>
+                                <option value="1">1 BHK</option>
+                                <option value="2">2 BHK</option>
+                                <option value="3">3 BHK</option>
+                                <option value="4">4 BHK</option>
+                                <option value="5">5+ BHK</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="area">
+                                <i class="fas fa-ruler-combined"></i>
+                                Area (Sq.ft)
+                            </label>
+                            <input type="number" id="area" placeholder="Enter area in sq.ft" required min="100">
+                        </div>
+                        <div class="form-group">
+                            <label for="bathrooms">
+                                <i class="fas fa-bath"></i>
+                                Bathrooms
+                            </label>
+                            <select id="bathrooms" required>
+                                <option value="">Select</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="furnishing">
+                                <i class="fas fa-couch"></i>
+                                Furnishing Type
+                            </label>
+                            <select id="furnishing" required>
+                                <option value="">Select</option>
+                                <option value="unfurnished">Unfurnished</option>
+                                <option value="semi-furnished">Semi-Furnished</option>
+                                <option value="fully-furnished">Fully Furnished</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="parking">
+                                <i class="fas fa-car"></i>
+                                Parking
+                            </label>
+                            <select id="parking" required>
+                                <option value="">Select</option>
+                                <option value="none">None</option>
+                                <option value="2-wheeler">2-Wheeler</option>
+                                <option value="4-wheeler">4-Wheeler</option>
+                                <option value="both">Both</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="floor">
+                                <i class="fas fa-building"></i>
+                                Floor Number
+                            </label>
+                            <select id="floor" required>
+                                <option value="">Select Floor</option>
+                                <option value="ground">Ground Floor</option>
+                                <option value="1-5">1-5</option>
+                                <option value="6-10">6-10</option>
+                                <option value="11-20">11-20</option>
+                                <option value="20+">20+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="propertyAge">
+                                <i class="fas fa-calendar"></i>
+                                Property Age
+                            </label>
+                            <select id="propertyAge" required>
+                                <option value="">Select Age</option>
+                                <option value="0-5">0-5 Years</option>
+                                <option value="5-10">5-10 Years</option>
+                                <option value="10-20">10-20 Years</option>
+                                <option value="20+">20+ Years</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group full-width">
+                            <label for="tenant">
+                                <i class="fas fa-users"></i>
+                                Tenant Preference
+                            </label>
+                            <select id="tenant" required>
+                                <option value="">Select Preference</option>
+                                <option value="family">Family</option>
+                                <option value="bachelor">Bachelor</option>
+                                <option value="any">Any</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="amenities-section">
+                        <label>Amenities</label>
+                        <div class="amenities-grid">
+                            <label class="amenity-checkbox">
+                                <input type="checkbox" value="gym">
+                                <span><i class="fas fa-dumbbell"></i> Gym</span>
+                            </label>
+                            <label class="amenity-checkbox">
+                                <input type="checkbox" value="pool">
+                                <span><i class="fas fa-swimming-pool"></i> Pool</span>
+                            </label>
+                            <label class="amenity-checkbox">
+                                <input type="checkbox" value="parking">
+                                <span><i class="fas fa-parking"></i> Parking</span>
+                            </label>
+                            <label class="amenity-checkbox">
+                                <input type="checkbox" value="security">
+                                <span><i class="fas fa-shield-alt"></i> Security</span>
+                            </label>
+                            <label class="amenity-checkbox">
+                                <input type="checkbox" value="power-backup">
+                                <span><i class="fas fa-bolt"></i> Power Backup</span>
+                            </label>
+                            <label class="amenity-checkbox">
+                                <input type="checkbox" value="club-house">
+                                <span><i class="fas fa-users"></i> Club House</span>
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-predict btn-glow">
+                        <i class="fas fa-magic"></i>
+                        <span>Predict Now</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </form>
+
+                <!-- Result Section -->
+                <div class="result-section glass-card" id="resultSection" style="display: none;">
+                    <div class="result-header">
+                        <h3><i class="fas fa-chart-line"></i> Prediction Result</h3>
+                        <button class="close-result" id="closeResult">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="result-content">
+                        <div class="main-result">
+                            <div class="estimated-rent">
+                                <p>Estimated Monthly Rent</p>
+                                <h2 class="rent-amount" id="rentAmount">₹0</h2>
+                                <div class="rent-range">
+                                    <span id="minRent">₹0</span> - <span id="maxRent">₹0</span>
+                                </div>
+                            </div>
+                            <div class="confidence-circle">
+                                <svg class="progress-ring" width="120" height="120">
+                                    <circle class="progress-ring-circle" stroke="url(#gradient)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                    <defs>
+                                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#00d4ff"/>
+                                            <stop offset="100%" stop-color="#7b2cbf"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="confidence-text">
+                                    <span id="confidenceScore">98%</span>
+                                    <small>Confidence</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="result-metrics">
+                            <div class="metric-card">
+                                <i class="fas fa-fire"></i>
+                                <div>
+                                    <span class="metric-label">Market Demand</span>
+                                    <span class="metric-value" id="demandStatus">High</span>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <div>
+                                    <span class="metric-label">Listing Velocity</span>
+                                    <span class="metric-value" id="listingVelocity">Fast</span>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <i class="fas fa-chart-area"></i>
+                                <div>
+                                    <span class="metric-label">Area Trend</span>
+                                    <span class="metric-value" id="areaTrend">+12.5%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recommendation-badge" id="recommendation">
+                            <i class="fas fa-star"></i>
+                            <span>Great Value - Below Market Average</span>
+                        </div>
+                        <div class="trend-chart">
+                            <h4>Rent Trend (Last 6 Months)</h4>
+                            <div class="chart-container">
+                                <div class="chart-bar-wrapper">
+                                    <div class="chart-bar" style="height: 65%"></div>
+                                    <span>Jan</span>
+                                </div>
+                                <div class="chart-bar-wrapper">
+                                    <div class="chart-bar" style="height: 70%"></div>
+                                    <span>Feb</span>
+                                </div>
+                                <div class="chart-bar-wrapper">
+                                    <div class="chart-bar" style="height: 75%"></div>
+                                    <span>Mar</span>
+                                </div>
+                                <div class="chart-bar-wrapper">
+                                    <div class="chart-bar" style="height: 80%"></div>
+                                    <span>Apr</span>
+                                </div>
+                                <div class="chart-bar-wrapper">
+                                    <div class="chart-bar" style="height: 85%"></div>
+                                    <span>May</span>
+                                </div>
+                                <div class="chart-bar-wrapper">
+                                    <div class="chart-bar" style="height: 90%"></div>
+                                    <span>Jun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prediction History -->
+            <div class="history-section" id="historySection" style="display: none;">
+                <h3><i class="fas fa-history"></i> Recent Predictions</h3>
+                <div class="history-list" id="historyList"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="gradient-text">Trusted by Industry Leaders</span>
+                </h2>
+                <p class="section-subtitle">See what our users say about us</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"SmartRent AI transformed how I manage my rental properties. The predictions are incredibly accurate and have helped me maximize my rental income by 25%."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                        <div>
+                            <h4>Rajesh Kumar</h4>
+                            <span>Property Investor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a tenant, finding the right apartment at the right price was always a challenge. SmartRent AI made it so easy to understand fair market rents."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                        <div>
+                            <h4>Priya Sharma</h4>
+                            <span>Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"The AI-powered insights are game-changing. I can now make data-driven decisions for my real estate portfolio with confidence."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="User">
+                        <div>
+                            <h4>Amit Patel</h4>
+                            <span>Real Estate Agent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="gradient-text">Frequently Asked Questions</span>
+                </h2>
+                <p class="section-subtitle">Got questions? We've got answers</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How accurate is the AI prediction?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our AI model achieves 98.4% accuracy by analyzing millions of data points including historical rental trends, location factors, property features, and market conditions. We continuously train our model with new data to improve accuracy.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer data for international markets?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, SmartRent AI focuses on major Indian metropolitan areas including Mumbai, Delhi, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and Ahmedabad. We plan to expand to international markets in the near future.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I integrate your data into my own app?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer a comprehensive API that allows developers to integrate our prediction engine into their applications. Contact our sales team for API access and documentation.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How often is the data updated?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our data is updated in real-time from multiple sources including rental listings, market reports, and government databases. This ensures you always have access to the most current market information.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Is my data secure and private?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We use bank-level encryption to protect all user data. We never share your personal information with third parties without your explicit consent. Your privacy is our top priority.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-home"></i>
+                        <span>SmartRent AI</span>
+                    </div>
+                    <p>SmartRent AI is a comprehensive real estate platform that empowers investors and property managers with data-driven insights to maximize rental income and optimize property performance.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Market Trends</a></li>
+                        <li><a href="#predict">Predictions</a></li>
+                        <li><a href="#about">Valuation</a></li>
+                        <li><a href="#">Compare</a></li>
+                        <li><a href="#">API Docs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SmartRent AI. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
